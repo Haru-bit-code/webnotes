@@ -33,7 +33,7 @@ Any static-friendly Next.js host works, e.g. `npx vercel deploy --prod`.
 Next.js (App Router), React, Tailwind CSS, marked, KaTeX, Mermaid, highlight.js, DOMPurify, @anthropic-ai/sdk.
 
 ## Contributing
-Fork the repo, make your change on a branch and open a pull request.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, tests and pull requests. Changes are listed in the [changelog](CHANGELOG.md).
 
 ## License
 [MIT](LICENSE) © 2026 Ansar Kamal

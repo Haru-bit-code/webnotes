@@ -1,0 +1,22 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please remove private note content and API keys from anything you attach.
+  - type: textarea
+    attributes: { label: What happened }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: Steps to reproduce }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What you expected }
+  - type: dropdown
+    attributes:
+      label: Where
+      options: [Web on desktop, Web on phone or tablet, Android app]
+    validations: { required: true }
+  - type: input
+    attributes: { label: Browser or Android version }
